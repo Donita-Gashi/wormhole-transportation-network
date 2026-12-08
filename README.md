@@ -27,7 +27,7 @@ pip install numpy networkx matplotlib loguru
 python wormhole_beam_solver.py data/spoc2/wormholes/database.npz zgjidhja.npy --order 10,0,11,1,9,2
 ```
 
-`database.npz` merret nga faqja e problemit (nuk është përfshirë këtu).
+`database.npz` merret nga faqja e problemit.
 
 Verifikimi me kodin zyrtar të ESA-s (`udp.py`):
 
